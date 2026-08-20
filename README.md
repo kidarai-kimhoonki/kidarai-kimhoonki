@@ -1,16 +1,24 @@
-## Hi there 👋
+## 김훈기 (Kim Hoonki)
 
-<!--
-**kidarai-kimhoonki/kidarai-kimhoonki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**키다리 AI콘텐츠기획팀** · AI 숏드라마 제작 파이프라인 개발
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 하는 일
+
+- AI 기반 숏드라마 기획–대본–영상 제작 파이프라인 설계 및 개발
+- 장르별 스토리 설계 시스템 구축
+- 영상 자동 생성·조립 도구 개발
+
+### 기술
+
+`Python` · `Git` · `AI 영상 생성 파이프라인` · `자동화 도구`
+
+### 연락
+
+- 📧 kidaraiteam@kidaraiteam.com
+- 🕘 근무 시간: 평일 10:00 – 19:00 (KST)
+
+---
+
+> 대부분의 작업은 비공개 저장소에서 진행됩니다.
